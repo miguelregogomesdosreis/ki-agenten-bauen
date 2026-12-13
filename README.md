@@ -124,6 +124,17 @@ Versionsstände: `docs/versionen.md`.
 
 ---
 
+## Fallstudien
+
+Konzepte, die die Vorlagen aus dem Anhang auf einen realen Anwendungsfall
+anwenden.
+
+| Ordner | Was es zeigt |
+|---|---|
+| `fallstudien/hkp-kosten-check` | Kostenvergleich für Zahnersatz: warum der „Agent" ein Workflow ist, und warum das Modell liest, aber nicht rechnet |
+
+---
+
 ## Mitmachen
 
 Fehler im Buch gefunden? Bitte ein Issue eröffnen. Errata landen in
